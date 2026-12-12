@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Fichiers de travail locaux (non demandés dans le livrable)
+analyse.py
+results.json
+tests/
+figures/
+captures/
